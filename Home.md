@@ -1,2 +1,3 @@
 Welcome to the dojo_rules wiki!
 1111
+[![Build Status](https://secure.travis-ci.org/rails/arel.svg?branch=master)](http://travis-ci.org/rails/arel)
